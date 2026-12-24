@@ -1,46 +1,18 @@
-<div align="center">
+<img src="./assets/banner.png" alt="CybSpark — security, systems and automation" width="100%" />
 
-<img src="./assets/banner.svg" alt="CybSpark — secure by design, reliable by default" width="100%" />
+I build practical tools for information security, infrastructure and everyday IT operations. My focus is on local-first software, straightforward configuration and reproducible workflows.
 
-<br/>
+## Selected projects
 
-`INFORMATION SECURITY` &nbsp; `LINUX` &nbsp; `INFRASTRUCTURE` &nbsp; `AUTOMATION`
+| Project | Purpose |
+| :-- | :-- |
+| [**CybWatch**](https://github.com/CybSpark/CybWatch) | Monitor TLS certificate expiry, trust and changes. |
+| [**CybShield**](https://github.com/CybSpark/CybShield) | Inspect Office and PDF documents for hidden data and selected privacy risks. |
+| [**CybType**](https://github.com/CybSpark/CybType) | Offline RU/EN input assistance and touch-typing practice; experimental Windows native integration. |
 
-</div>
+## Working with
 
-## About
+Linux · Bash · Python · Git · SQL · TCP/IP · Rust
 
-I work at the intersection of **information security, IT infrastructure and automation**. I like systems that are understandable, dependable and easy to maintain.
+I prefer small, maintainable utilities, explicit privacy boundaries and tests that demonstrate actual behavior. The projects are open source and include documentation, build instructions and current limitations.
 
-I'm interested in turning repetitive administrative tasks into practical tools, and making infrastructure more resilient without adding unnecessary complexity.
-
-## Focus areas
-
-| 🔐 Security | ⚙️ Engineering |
-| :--- | :--- |
-| System hardening and access control | Linux administration and shell scripting |
-| Endpoint and network protection | Infrastructure automation and monitoring |
-| Secure configuration and certificates | Databases, integrations and troubleshooting |
-
-## Toolbox
-
-`Linux` &nbsp; `Bash` &nbsp; `Python` &nbsp; `Git` &nbsp; `SQL` &nbsp; `TCP/IP`
-
-**Exploring:** Ansible · Infrastructure as Code · CI/CD
-
-## Engineering principles
-
-- **Security first.** Make the safe path the simplest path.
-- **Automate the repetitive.** Prefer reproducible workflows to manual fixes.
-- **Keep it maintainable.** Clear configuration, useful documentation, sensible defaults.
-- **Verify the result.** Test, measure and improve before calling a task complete.
-
----
-
-<div align="center">
-
-`$ whoami` &nbsp; → &nbsp; **CybSpark**
-
-*Build. Secure. Automate.*
-
-</div>
